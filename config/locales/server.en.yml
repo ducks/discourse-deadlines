@@ -1,0 +1,7 @@
+en:
+  site_settings:
+    discourse_deadlines_enabled: "Enable decide-by dates on topics."
+    discourse_deadlines_allowed_categories: "Categories where topics can have a decide-by date. Leave empty to allow all categories."
+  discourse_deadlines:
+    errors:
+      must_be_in_future: "must be in the future"

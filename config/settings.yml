@@ -1,0 +1,8 @@
+discourse_deadlines:
+  discourse_deadlines_enabled:
+    default: false
+    client: true
+  discourse_deadlines_allowed_categories:
+    type: category_list
+    default: ""
+    client: true

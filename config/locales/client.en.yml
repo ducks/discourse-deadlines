@@ -1,0 +1,48 @@
+en:
+  admin_js:
+    admin:
+      site_settings:
+        categories:
+          discourse_deadlines: "Decide by"
+  js:
+    action_codes:
+      decide_by_passed: "Decide-by date passed %{when}"
+    discourse_deadlines:
+      title: "Decide-by dates"
+      decide_by: "Decide by"
+      overdue: "Overdue"
+      set: "Set decide-by date"
+      edit: "Change"
+      composer_label: "Decide by (optional)"
+      list_title: "Decide-by date: %{countdown}"
+      notify_preference: "Notify me when a decide-by date passes on topics I created or watch"
+      remaining:
+        days:
+          one: "%{count} day left"
+          other: "%{count} days left"
+        hours:
+          one: "%{count} hour left"
+          other: "%{count} hours left"
+        minutes:
+          one: "%{count} minute left"
+          other: "%{count} minutes left"
+      compact:
+        days: "%{count}d"
+        hours: "%{count}h"
+        minutes: "%{count}m"
+      modal:
+        title: "Decide-by date"
+        date: "Date"
+        save: "Save"
+        clear: "Remove date"
+      notification:
+        title: "Decide-by date passed"
+        overdue: "Decide-by date passed"
+      admin:
+        title: "Decide by"
+        overdue: "Overdue topics"
+        overdue_description: "Open topics whose decide-by date has passed, oldest first."
+        topic: "Topic"
+        author: "Author"
+        decide_by: "Decide by"
+        no_overdue: "No open topics are past their decide-by date."

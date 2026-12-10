@@ -1,0 +1,62 @@
+.discourse-deadlines-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-left: 3px solid var(--tertiary);
+  background: var(--primary-very-low);
+  color: var(--primary-high);
+
+  &--overdue {
+    border-left-color: var(--danger);
+
+    .discourse-deadlines-banner__countdown {
+      color: var(--danger);
+      font-weight: bold;
+    }
+  }
+
+  &--empty {
+    padding: 0;
+    border-left: 0;
+    background: none;
+  }
+
+  &__countdown {
+    color: var(--primary-medium);
+  }
+}
+
+.discourse-deadlines-list-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-left: var(--space-1);
+  color: var(--primary-medium);
+  font-size: var(--font-down-2);
+  white-space: nowrap;
+
+  &--overdue {
+    color: var(--danger);
+  }
+}
+
+.discourse-deadlines-composer-field {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+  padding-inline: var(--space-4);
+
+  label {
+    margin: 0;
+    color: var(--primary-medium);
+  }
+
+  input[type="date"] {
+    margin: 0;
+    width: auto;
+  }
+}
